@@ -1,0 +1,10 @@
+{
+  "validOrgUser": {
+    "email": "hoga.hitesh@gmail.com",
+    "password": "test123"
+  },
+  "invalidOrgUser": {
+    "email": "wrong",
+    "password": "wrong123"
+  }
+}
